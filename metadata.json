@@ -1,0 +1,6 @@
+{
+  "name": "Educación Vial RD",
+  "description": "Portal Oficial de Educación Vial de la República Dominicana. Recursos oficiales, manual, señales, práctica y simulador examen teórico.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
